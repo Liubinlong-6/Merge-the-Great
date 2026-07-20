@@ -1,0 +1,33 @@
+# Video Merge Tool Configuration
+# 视频合成工具配置文件
+# 使用前请复制本文件为 config.ini，并填入你自己的真实路径
+
+# 固定输出规格（不填则自动检测）
+TARGET_WIDTH=1080
+TARGET_HEIGHT=1920
+TARGET_FPS=30
+
+# Number of folders to merge (2-10)
+# 要合并的文件夹数量（2-10个）
+FOLDER_COUNT=6
+
+# Folder paths (支持中文路径)
+# 文件夹路径列表，数量要和 FOLDER_COUNT 一致，多个往后新增即可
+FOLDER_0=D:\你的素材\1封面
+FOLDER_1=D:\你的素材\2片头
+FOLDER_2=D:\你的素材\3受益人
+FOLDER_3=D:\你的素材\4产品
+FOLDER_4=D:\你的素材\5下单
+FOLDER_5=D:\你的素材\6下单
+
+# Output folder (default: output)
+# 输出文件夹（默认：output）
+OUTPUT=D:\你的输出目录\output
+
+# Output file name suffix
+# 输出文件名后缀
+SUFFIX=my-video
+
+# Number of videos to generate (0 = all combinations)
+# 要生成的视频数量（0 = 生成所有组合）
+GENERATE_COUNT=100

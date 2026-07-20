@@ -1,0 +1,16 @@
+# 真实配置文件（含个人素材路径，不上传）
+config.ini
+
+# FFmpeg 可执行文件包（体积大，请自行下载，不纳入仓库）
+ffmpeg-8.0.1-essentials_build/
+ffmpeg*/
+
+# 视频输出与缓存（体积大且是个人素材，不纳入仓库）
+output/
+*.mp4
+*.mov
+*.avi
+
+# Windows 系统文件
+Thumbs.db
+desktop.ini
